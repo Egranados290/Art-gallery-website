@@ -1,0 +1,271 @@
+@import url('./fonts.css');
+
+*,
+::after,
+*::before {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Outfit', sans-serif;
+    background: #f2f2f2;
+}
+
+h1,
+h2,
+h3,
+h4 {
+    margin: 0;
+    font-family: 'Big Shoulders', sans-serif;
+}
+
+p {
+    color: #444444;
+    font-weight: 300;
+    font-family: 'Outfit', sans-serif;
+}
+
+a {
+    text-decoration: none;
+    font-family: 'Big Shoulders', sans-serif;
+}
+
+button {
+    border: none;
+    outline: none;
+    background: none;
+}
+
+img {
+    display: block;
+}
+
+/* CLASES GENERALES */
+
+.button {
+    background: transparent;
+    /* flex */
+    display: flex;
+
+    &:hover {
+        a {
+            background: #D5966C;
+        }
+
+        img {
+            background: #151515;
+        }
+    }
+
+    a,
+    img {
+        transition: all .3s ease-in-out;
+    }
+
+    a {
+        font-size: 1.25rem;
+        color: #fff;
+        font-weight: 700;
+        letter-spacing: 3.64px;
+        padding: 24px 32px;
+        background: #151515;
+        text-transform: uppercase;
+    }
+
+    img {
+        max-width: 100%;
+        height: auto;
+        padding: 24px 24px;
+        background: #D5966C;
+
+    }
+}
+
+/* VERSION DE MOBILE */
+
+header {
+    position: relative;
+    max-width: 23.438rem;
+    margin-inline: auto;
+
+    button {
+        position: absolute;
+        margin: 10px;
+    }
+}
+
+main {
+    max-width: 23.438rem;
+    margin-inline: auto;
+    padding: 80px 16px;
+    background: #151515;
+
+    h1 {
+        color: white;
+        font-size: 3.438rem;
+        font-weight: 800;
+        text-transform: uppercase;
+        padding-bottom: 48px;
+    }
+
+    .info_location {
+        display: flex;
+        gap: 20px;
+        flex-direction: column;
+
+        .info_street {
+            display: flex;
+            gap: 20px;
+            flex-direction: column;
+
+            h2 {
+                color: #D5966C;
+                font-size: 2.25rem;
+                text-transform: uppercase;
+            }
+
+            p {
+                max-width: 21.438rem;
+                color: white;
+                font-size: 1.125rem;
+            }
+        }
+
+        .info_description {
+            p {
+                color: white;
+                font-size: 1.125rem;
+            }
+        }
+    }
+
+}
+
+
+footer {
+    max-width: 23.438rem;
+    margin-inline: auto;
+    padding: 48px 16px;
+    background: #D5966C;
+
+    .info_footer {
+        margin-inline: auto;
+        /* flex */
+        display: flex;
+        gap: 40px;
+        flex-direction: column;
+
+        .logo_text {
+            display: flex;
+            gap: 40px;
+            flex-direction: column;
+
+            img {
+                max-width: 100%;
+            }
+
+            p {
+                color: #151515;
+                line-height: 1.4;
+                font-size: 1.125rem;
+            }
+        }
+
+        .redes {
+            display: flex;
+            gap: 20px;
+
+        }
+    }
+
+}
+
+svg {
+    fill: black;
+
+    &:hover {
+        cursor: pointer;
+        fill: white;
+    }
+}
+
+@media (width >=48rem) {
+    header {
+        max-width: 48rem;
+    }
+
+    main {
+        max-width: 48rem;
+        padding: 48px 40px;
+
+        .location {
+            /* flex */
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+
+            .info_location {
+                max-width: 24.875rem;
+            }
+        }
+    }
+
+    footer {
+        padding: 48px 40px;
+        max-width: 48rem;
+
+        .info_footer {
+            justify-content: space-between;
+            flex-direction: row;
+
+            .logo_text {
+                max-width: 45.625rem;
+                flex-direction: row;
+            }
+        }
+    }
+}
+
+
+@media (width >=90rem) {
+    header {
+        max-width: 90rem;
+
+        button {
+            margin: 10px 165px;
+        }
+    }
+
+    main {
+        max-width: 90rem;
+        padding: 80px 165px;
+
+        .location {
+            h1 {
+                max-width: 21.875rem;
+                font-size: 4.375rem;
+            }
+
+            .info_location {
+                max-width: 33.75rem;
+            }
+        }
+    }
+
+    footer {
+        padding: 80px 165px;
+        max-width: 90rem;
+
+        .info_footer {
+            justify-content: space-between;
+            flex-direction: row;
+
+            .logo_text {
+                max-width: 45.625rem;
+                flex-direction: row;
+            }
+        }
+    }
+}
